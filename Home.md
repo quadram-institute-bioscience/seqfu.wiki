@@ -1,1 +1,22 @@
-Welcome to the **seqfu** wiki!
+
+<img alt="seqfu logo" align="right" width="200" height="200" src="https://github.com/quadram-institute-bioscience/seqfu/raw/master/docs/seqfu-logo-small.png">
+
+# seqfu
+A collection of Sequence FASTX Utilities, partly shipped with this repository and partly coming from external sources.
+
+[![Build Status](https://travis-ci.org/quadram-institute-bioscience/seqfu.svg?branch=master)](https://travis-ci.org/quadram-institute-bioscience/seqfu)
+
+### FASTX tools
+* **[fu-cat](fu-cat)**, concatenate FASTX files
+* **[fu-grep](fu-grep)**, extract sequences by DNA pattern, by name or comment
+* **[fu-len](fu-len)**, filter sequences by size
+* **[fu-count](fu-count)**, count sequences
+* **[fu-rename](fu-rename)**, rename sequences with a prefix
+
+### Paired-end tools
+* **[pe-cat](pe-cat)**, concatenate paired-end files (error tolerant, can be used to repair broken PE)
+* **[pe-len](pe-len)**
+
+### Other FASTX tools
+* **n50**, calculate N50, number of sequences, minimum, maximum and total length
+* **interleafq**, interleave and deinterleave paired sequences
