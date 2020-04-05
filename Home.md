@@ -6,6 +6,11 @@ A collection of Sequence FASTX Utilities, partly shipped with this repository an
 
 [![Build Status](https://travis-ci.org/quadram-institute-bioscience/seqfu.svg?branch=master)](https://travis-ci.org/quadram-institute-bioscience/seqfu)
 
+## Installation
+* [Installation](Install)
+* [Releases](History)
+
+## Provided Tools
 ### FASTX tools
 * **[fu-cat](fu-cat)**, concatenate FASTX files
 * **[fu-grep](fu-grep)**, extract sequences by DNA pattern, by name or comment
