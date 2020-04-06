@@ -16,6 +16,20 @@ A script, when invoked without any parameter, should print on the standard error
 
 ```
 
-If some important options are mandatory to have a basic functionality, they should be metioned also without invoking `--help`.
+If some important options are mandatory to have basic functionality, they should be mentioned also without invoking `--help`.
 
 If the script accepts an *input stream*, it is recommended that it prints the splash screen if no other argument was supplied.
+
+## Manual
+
+When invoked with `--help` the program should display a *man style* manual, provided by `Pod::Usage`. The POD documentation should be converted to HTML and markdown and added to this repository documentation.
+
+## Input files
+
+When a single input file is requested (or a set of independently processed input files), the recommended styles are (the last example is for scripts reading from the standard input):
+```
+program_name [options] FILE
+program_name [options] FILE1 [FILE2 ... FILEn]
+program_name [options] [FILE1 ... FILEn]
+
+```
