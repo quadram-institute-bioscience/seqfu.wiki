@@ -9,6 +9,7 @@ A collection of Sequence FASTX Utilities, partly shipped with this repository an
 ## Installation
 * [Installation](Install)
 * [Releases](History)
+* [Design guidelines](Design-guidelines)
 
 ## Provided Tools
 ### FASTX tools
