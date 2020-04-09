@@ -10,9 +10,11 @@ n50.pl [options] [FILE1 FILE2 FILE3...]
 ## Parameters
 
  * **-o, --sortby**
+
     Sort by field: 'N50' (default), 'min', 'max', 'seqs', 'size', 'path'. 
     By default will be descending for numeric fields, ascending for 'path'. See -r, --reverse.
  * **-r, --reverse**
+
     Reverse sort (see: -o);
 -f, --format
 
