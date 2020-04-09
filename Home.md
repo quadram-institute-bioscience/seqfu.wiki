@@ -24,5 +24,5 @@ A collection of Sequence FASTX Utilities, partly shipped with this repository an
 * **[pe-len](pe-len)**
 
 ### Other FASTX tools
-* **n50**, calculate N50, number of sequences, minimum, maximum and total length
-* **interleafq**, interleave and deinterleave paired sequences
+* **[n50](n50)**, calculate N50, number of sequences, minimum, maximum and total length
+* **[interleafq](interleafq)**, interleave and deinterleave paired sequences
