@@ -21,7 +21,9 @@ A collection of Sequence FASTX Utilities, partly shipped with this repository an
 
 ### Paired-end tools
 * **[pe-cat](pe-cat)**, concatenate paired-end files (error tolerant, can be used to repair broken PE)
-* **[pe-len](pe-len)**
+* **[pe-len](pe-len)**, filter paired end sets by length
+* **[pe-grep](pe-grep)**, filter paired end sets
+* **[pe-ren](pe-ren)**, rename FASTQ files using barcodes or Illumina paired ends
 
 ### Other FASTX tools
 * **[n50](n50)**, calculate N50, number of sequences, minimum, maximum and total length
