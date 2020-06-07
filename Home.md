@@ -1,5 +1,5 @@
 [![Build Status](https://travis-ci.org/quadram-institute-bioscience/seqfu.svg?branch=master)](https://travis-ci.org/quadram-institute-bioscience/seqfu)
-[![Miniconda](https://anaconda.org/bioconda/seqfu/badges/installer/conda.svg)](https://anaconda.org/bioconda/seqfu)
+[![Miniconda](https://img.shields.io/conda/vn/bioconda/seqfu)](https://anaconda.org/bioconda/seqfu)
 <img alt="seqfu logo" align="right" width="200" height="200" src="https://github.com/quadram-institute-bioscience/seqfu/raw/master/docs/seqfu-logo-small.png">
 
 # 𝕤𝕖𝕢𝕗𝕦
