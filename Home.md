@@ -6,7 +6,7 @@ A collection of Sequence FASTX Utilities, partly shipped with this repository an
 
 They have been built around the `FASTX::Reader` perl module, that:
 * Reads FASTQ and FASTA sequences with the same parser
-* Parses _both_ name _and_ comments from sequence headers (i.e. `>Seq_name length=12`)
+* Parses _both_ name _and_ comments from sequence headers (i.e. `>Seq_name length=1200`)
 * Natively support paired-end files
 * Supports .gz input files
 * Supports reading from standard input
