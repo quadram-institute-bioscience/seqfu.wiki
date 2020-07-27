@@ -1,7 +1,18 @@
-## Releases
+## Roadmap
 
+This repository aims at unifying under a single package a set of scripts I wrote over the years to perform common manipulations of FASTA and FASTQ files.
+
+It's under development and until version 1.0.0 APIs might change
+
+
+## Releases
+* **v 0.6.0**
+  * Introduced `BioX::Seq` for new scripts
+* **v 0.5.0**
+  * Added `fu-extract`
+  * Shipping a common library `FASTX::Utils`
 * **v 0.1.0**
- Initial release
+  * Initial release
 
 ## Other links
 
