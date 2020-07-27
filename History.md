@@ -11,6 +11,8 @@ It's under development and until version 1.0.0 APIs might change
 * **v 0.5.0**
   * Added `fu-extract`
   * Shipping a common library `FASTX::Utils`
+* **v 0.2.0**
+  * Experimental Paired End datasets support
 * **v 0.1.0**
   * Initial release
 
