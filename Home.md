@@ -25,6 +25,7 @@ They have been built around the `FASTX::Reader` perl module, that:
 * **[fu-len](fu-len)**, filter sequences by size
 * **[fu-count](fu-count)**, count sequences
 * **[fu-rename](fu-rename)**, rename sequences with a prefix
+* **[fu-sort](fu-sort)**, sort sequences by size
 
 ### Paired-end tools
 * **[pe-cat](pe-cat)**, concatenate paired-end files (error tolerant, can be used to repair broken PE)
