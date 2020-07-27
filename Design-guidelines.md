@@ -22,14 +22,14 @@ If the script accepts an *input stream*, it is recommended that it prints the sp
 
 ## Manual
 
-When invoked with `--help` the program should display a *man style* manual, provided by `Pod::Usage`. The POD documentation should be converted to HTML and markdown and added to this repository documentation.
+When invoked with `--help` the program should display a *man style* manual, provided by `Pod::Usage`. The POD documentation should be converted to HTML and markdown and added to this repository documentation. If the documentation is short, a simple list of parameters can be used.
 
-## Input files
+## Input files and standard input
 
 When a single input file is requested (or a set of independently processed input files), the recommended styles are (the last example is for scripts reading from the standard input):
 ```
 program_name [options] FILE
 program_name [options] FILE1 [FILE2 ... FILEn]
 program_name [options] [FILE1 ... FILEn]
-
 ```
+If the '-' character is supplied among the (or as the sole) filenames, it will be interpreted as _read from STDIN_.
