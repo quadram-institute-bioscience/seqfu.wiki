@@ -16,8 +16,9 @@ data/compressed.fastq.gz	3
 ```
 
 ## Parameters
+
+* Filename options:
 ```
-  FILE NAME
     -a, --abspath
         Print the absolute path of the filename (the absolute path is always
         the table key, but if relative paths are supplied, they will be
@@ -29,7 +30,9 @@ data/compressed.fastq.gz	3
     -d, --thousandsep
         Print reads number with a "," used as thousand separator
 
-  OUTPUT FORMAT
+```
+* Output format
+```
     Default output format is the filename and reads counts, tab separated.
     Options formatting either filename ("-a", "-b") and reads counts ("-d")
     will still work.
@@ -56,7 +59,10 @@ data/compressed.fastq.gz	3
           | 4 | data/compressed.fastq.gz |    3 |  1 | FASTQ  |
           '---+--------------------------+------+----+--------'
 
-  SORTING
+```
+
+* Sorting
+```
     -s, --sortby
         Sort by field: 'order' (default, that is the order of the input files
         as supplied by the user), 'count' (number of sequences), 'name'
@@ -65,8 +71,9 @@ data/compressed.fastq.gz	3
 
     -r, --reverse
         Reverse the sorting order.
-
-  OTHER
+```
+* Other
+```
     -f, --fastx
         Force FASTX reader also for files ending by .fastq or .fq (by default
         would use getFastqRead() )
