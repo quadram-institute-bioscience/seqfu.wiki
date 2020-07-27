@@ -5,12 +5,14 @@
 # 𝕤𝕖𝕢𝕗𝕦
 A collection of Sequence FASTX Utilities, partly shipped with this repository and partly coming from external sources.
 
-They have been built around the `FASTX::Reader` perl module, that:
+They have been originally built around the `FASTX::Reader` Perl module, that:
 * Reads FASTQ and FASTA sequences with the same parser
 * Parses _both_ name _and_ comments from sequence headers (i.e. `>Seq_name length=1200`)
 * Natively support paired-end files
 * Supports .gz input files
 * Supports reading from standard input
+
+New scripts also adopt `BioX::Seq`.
 
 
 ## Installation
