@@ -1,1 +1,1 @@
-_[SeqFU](https://github.com/quadram-institute-bioscience/seqfu/wiki)_ - a collection of tools to parse and manipulate FASTA and FASTQ files, supporting compressed input
+🧬 _[SeqFU](https://github.com/quadram-institute-bioscience/seqfu/wiki)_ - a collection of tools to parse and manipulate FASTA and FASTQ files, supporting compressed input
