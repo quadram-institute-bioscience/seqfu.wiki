@@ -6,6 +6,8 @@ It's under development and until version 1.0.0 APIs might change
 
 
 ## Releases
+* **v 0.7.0**
+  * Rewrite of some utilities in nim, with notable speedup
 * **v 0.6.0**
   * Introduced `BioX::Seq` for new scripts
 * **v 0.5.0**
